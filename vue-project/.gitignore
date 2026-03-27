@@ -1,0 +1,41 @@
+# 依赖
+node_modules/
+dist/
+
+# 环境变量
+.env
+.env.local
+.env.production.local
+
+# 日志
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+.cache/
+
+# 构建输出
+build/
+coverage/
+
+# 数据库备份
+*.sql.backup
+
+# 其他
+.npm
+.eslintcache
