@@ -7,6 +7,12 @@
       <div class="blur-circle circle-3"></div>
     </div>
 
+    <!-- 大标题和副标题 -->
+    <div class="main-title-section">
+      <h1 class="main-title">节气风物诗</h1>
+      <p class="subtitle">在诗词中体味物候的美感，感受四季轮回的诗意</p>
+    </div>
+
     <!-- 季节导航栏 -->
     <nav class="season-nav">
       <div class="nav-container">
@@ -19,21 +25,9 @@
         >
           <span class="nav-icon">{{ season.icon }}</span>
           <span class="nav-name">{{ season.name }}</span>
-          <span class="nav-sub">{{ season.subtitle }}</span>
         </div>
       </div>
-      <!-- 二十四节气歌 -->
-      <div class="season-song-banner">
-        <span class="song-icon">🎵</span>
-        <span class="song-text">{{ currentSeason.song }}</span>
-      </div>
     </nav>
-
-    <!-- 大标题和副标题 -->
-    <div class="main-title-section">
-      <h1 class="main-title">节气风物诗</h1>
-      <p class="subtitle">在诗词中体味物候的美感，感受四季轮回的诗意</p>
-    </div>
 
     <!-- 主内容：分屏展示 -->
     <transition name="fade" mode="out-in">
@@ -112,10 +106,7 @@
       </div>
     </transition>
 
-    <footer class="poetry-footer">
-      <p>二十四节气 · 风物诗</p>
-      <p class="footer-small">每一候，都是大地写给天空的诗句</p>
-    </footer>
+
   </div>
 </template>
 
@@ -691,18 +682,18 @@ export default {
 }
 
 .nav-icon {
-  font-size: 1.6rem;
+  font-size: 2.0rem;
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
 }
 
 .nav-name {
-  font-size: 1.3rem;
+  font-size: 1.8rem;
   font-weight: 700;
   font-family: 'Noto Serif SC', serif;
 }
 
 .nav-sub {
-  font-size: 0.7rem;
+  font-size: 0.9rem;
   color: #8b765c;
   letter-spacing: 1px;
 }
@@ -711,31 +702,7 @@ export default {
   color: #5a3e28;
 }
 
-/* 二十四节气歌横幅 */
-.season-song-banner {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 0.6rem 1.5rem 1rem;
-  text-align: center;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.8rem;
-  border-top: 1px dashed rgba(190, 160, 120, 0.3);
-}
 
-.song-icon {
-  font-size: 1.2rem;
-  color: #b5956e;
-}
-
-.song-text {
-  font-size: 0.95rem;
-  color: #7d6548;
-  letter-spacing: 1px;
-  font-family: 'Noto Serif SC', serif;
-  line-height: 1.6;
-}
 
 /* 大标题和副标题 */
 .main-title-section {
@@ -1145,26 +1112,7 @@ export default {
   background: #8b6e4e;
 }
 
-/* 页脚 */
-.poetry-footer {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  padding: 2rem 1rem 2.5rem;
-  border-top: 1px solid #ecdccb;
-  background: rgba(255, 248, 235, 0.6);
-}
 
-.poetry-footer p {
-  font-size: 0.85rem;
-  color: #ab8e6c;
-  margin-bottom: 0.3rem;
-}
-
-.footer-small {
-  font-size: 0.7rem;
-  color: #c6aa86;
-}
 
 /* 过渡动画 */
 .fade-enter-active,
