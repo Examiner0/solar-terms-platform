@@ -300,7 +300,117 @@ export const phenologyData = [
   // 雨水物候
   { term_id: 2, phase: "一候", content: "獭祭鱼", description: "水獭开始捕鱼" },
   { term_id: 2, phase: "二候", content: "鸿雁来", description: "大雁从南方飞回" },
-  { term_id: 2, phase: "三候", content: "草木萌动", description: "草木开始发芽生长" }
+  { term_id: 2, phase: "三候", content: "草木萌动", description: "草木开始发芽生长" },
+  
+  // 惊蛰物候
+  { term_id: 3, phase: "一候", content: "桃始华", description: "桃花开始盛开" },
+  { term_id: 3, phase: "二候", content: "仓庚鸣", description: "黄鹂开始鸣叫" },
+  { term_id: 3, phase: "三候", content: "鹰化为鸠", description: "鹰躲藏起来，斑鸠开始出现" },
+  
+  // 春分物候
+  { term_id: 4, phase: "一候", content: "玄鸟至", description: "燕子从南方飞来" },
+  { term_id: 4, phase: "二候", content: "雷乃发声", description: "开始打雷" },
+  { term_id: 4, phase: "三候", content: "始电", description: "开始出现闪电" },
+  
+  // 清明物候
+  { term_id: 5, phase: "一候", content: "桐始华", description: "桐花开始盛开" },
+  { term_id: 5, phase: "二候", content: "田鼠化为鴽", description: "田鼠躲藏，鹌鹑开始出现" },
+  { term_id: 5, phase: "三候", content: "虹始见", description: "开始出现彩虹" },
+  
+  // 谷雨物候
+  { term_id: 6, phase: "一候", content: "萍始生", description: "浮萍开始生长" },
+  { term_id: 6, phase: "二候", content: "鸣鸠拂其羽", description: "斑鸠开始梳理羽毛" },
+  { term_id: 6, phase: "三候", content: "戴胜降于桑", description: "戴胜鸟落在桑树上" },
+  
+  // 立夏物候
+  { term_id: 7, phase: "一候", content: "蝼蝈鸣", description: "蝼蝈开始鸣叫" },
+  { term_id: 7, phase: "二候", content: "蚯蚓出", description: "蚯蚓钻出泥土" },
+  { term_id: 7, phase: "三候", content: "王瓜生", description: "王瓜开始生长" },
+  
+  // 小满物候
+  { term_id: 8, phase: "一候", content: "苦菜秀", description: "苦菜开始茂盛" },
+  { term_id: 8, phase: "二候", content: "靡草死", description: "喜阴的草类开始枯死" },
+  { term_id: 8, phase: "三候", content: "麦秋至", description: "麦子开始成熟" },
+  
+  // 芒种物候
+  { term_id: 9, phase: "一候", content: "螳螂生", description: "螳螂开始出现" },
+  { term_id: 9, phase: "二候", content: "鹏始鸣", description: "伯劳鸟开始鸣叫" },
+  { term_id: 9, phase: "三候", content: "反舌无声", description: "反舌鸟停止鸣叫" },
+  
+  // 夏至物候
+  { term_id: 10, phase: "一候", content: "鹿角解", description: "鹿角开始脱落" },
+  { term_id: 10, phase: "二候", content: "蜩始鸣", description: "蝉开始鸣叫" },
+  { term_id: 10, phase: "三候", content: "半夏生", description: "半夏开始生长" },
+  
+  // 小暑物候
+  { term_id: 11, phase: "一候", content: "温风至", description: "热风开始吹来" },
+  { term_id: 11, phase: "二候", content: "蟋蟀居壁", description: "蟋蟀躲在墙壁缝隙中" },
+  { term_id: 11, phase: "三候", content: "鹰始挚", description: "鹰开始学习飞翔" },
+  
+  // 大暑物候
+  { term_id: 12, phase: "一候", content: "腐草为萤", description: "腐草变成萤火虫" },
+  { term_id: 12, phase: "二候", content: "土润溽暑", description: "土壤湿润，天气闷热" },
+  { term_id: 12, phase: "三候", content: "大雨时行", description: "时常下大雨" },
+  
+  // 立秋物候
+  { term_id: 13, phase: "一候", content: "凉风至", description: "凉风开始吹来" },
+  { term_id: 13, phase: "二候", content: "白露降", description: "早晨开始有露水" },
+  { term_id: 13, phase: "三候", content: "寒蝉鸣", description: "寒蝉开始鸣叫" },
+  
+  // 处暑物候
+  { term_id: 14, phase: "一候", content: "鹰乃祭鸟", description: "鹰开始捕猎鸟类" },
+  { term_id: 14, phase: "二候", content: "天地始肃", description: "天地开始肃杀" },
+  { term_id: 14, phase: "三候", content: "禾乃登", description: "庄稼开始成熟" },
+  
+  // 白露物候
+  { term_id: 15, phase: "一候", content: "鸿雁来", description: "大雁开始南飞" },
+  { term_id: 15, phase: "二候", content: "玄鸟归", description: "燕子飞回南方" },
+  { term_id: 15, phase: "三候", content: "群鸟养羞", description: "鸟类开始储存食物" },
+  
+  // 秋分物候
+  { term_id: 16, phase: "一候", content: "雷始收声", description: "雷声开始消失" },
+  { term_id: 16, phase: "二候", content: "蛰虫坯户", description: "昆虫开始封塞洞穴" },
+  { term_id: 16, phase: "三候", content: "水始涸", description: "河流开始干涸" },
+  
+  // 寒露物候
+  { term_id: 17, phase: "一候", content: "鸿雁来宾", description: "大雁全部南飞" },
+  { term_id: 17, phase: "二候", content: "雀入大水为蛤", description: "雀鸟消失，蛤蜊出现" },
+  { term_id: 17, phase: "三候", content: "菊有黄华", description: "菊花开始盛开" },
+  
+  // 霜降物候
+  { term_id: 18, phase: "一候", content: "豺乃祭兽", description: "豺狼开始捕猎" },
+  { term_id: 18, phase: "二候", content: "草木黄落", description: "树叶枯黄飘落" },
+  { term_id: 18, phase: "三候", content: "蛰虫咸俯", description: "昆虫开始冬眠" },
+  
+  // 立冬物候
+  { term_id: 19, phase: "一候", content: "水始冰", description: "水开始结冰" },
+  { term_id: 19, phase: "二候", content: "地始冻", description: "土地开始冻结" },
+  { term_id: 19, phase: "三候", content: "雉入大水为蜃", description: "野鸡消失，大蛤出现" },
+  
+  // 小雪物候
+  { term_id: 20, phase: "一候", content: "虹藏不见", description: "彩虹不再出现" },
+  { term_id: 20, phase: "二候", content: "天气上升", description: "阳气上升，阴气下降" },
+  { term_id: 20, phase: "三候", content: "闭塞成冬", description: "天地闭塞，进入冬天" },
+  
+  // 大雪物候
+  { term_id: 21, phase: "一候", content: "鹖鴠不鸣", description: "寒号鸟停止鸣叫" },
+  { term_id: 21, phase: "二候", content: "虎始交", description: "老虎开始交配" },
+  { term_id: 21, phase: "三候", content: "荔挺出", description: "荔草开始生长" },
+  
+  // 冬至物候
+  { term_id: 22, phase: "一候", content: "蚯蚓结", description: "蚯蚓蜷缩身体" },
+  { term_id: 22, phase: "二候", content: "麋角解", description: "麋鹿角开始脱落" },
+  { term_id: 22, phase: "三候", content: "水泉动", description: "泉水开始流动" },
+  
+  // 小寒物候
+  { term_id: 23, phase: "一候", content: "雁北乡", description: "大雁开始向北飞" },
+  { term_id: 23, phase: "二候", content: "鹊始巢", description: "喜鹊开始筑巢" },
+  { term_id: 23, phase: "三候", content: "雉始雊", description: "野鸡开始鸣叫" },
+  
+  // 大寒物候
+  { term_id: 24, phase: "一候", content: "鸡乳", description: "母鸡开始孵化小鸡" },
+  { term_id: 24, phase: "二候", content: "征鸟厉疾", description: "猛禽飞翔迅速" },
+  { term_id: 24, phase: "三候", content: "水泽腹坚", description: "水域结冰最厚" }
 ];
 
 // 饮食习俗数据
@@ -582,5 +692,115 @@ export const poetryData = [
     term_id: 2,
     title: "雨水",
     content: "水獭把捕到的鱼摆在岸边，像是感谢河流的馈赠，大雁排成人字从南方归来，小草在雨里探出了头，天地间，都是新生的味道。"
+  },
+  {
+    term_id: 3,
+    title: "惊蛰",
+    content: "一声雷鸣，惊醒了沉睡的大地，桃花绽放，黄鹂歌唱，万物在春光中苏醒，生机勃勃。"
+  },
+  {
+    term_id: 4,
+    title: "春分",
+    content: "昼夜平分，阴阳相半，燕子归来，春雷阵阵，电光闪烁，春天正式宣告它的到来。"
+  },
+  {
+    term_id: 5,
+    title: "清明",
+    content: "桐花盛开，彩虹初现，祭祖踏青，缅怀先人，在春光明媚中感受生命的延续。"
+  },
+  {
+    term_id: 6,
+    title: "谷雨",
+    content: "雨生百谷，浮萍生长，斑鸠梳理羽毛，戴胜落在桑树上，春天的最后一个节气，孕育着丰收的希望。"
+  },
+  {
+    term_id: 7,
+    title: "立夏",
+    content: "蝼蝈鸣叫，蚯蚓钻出泥土，王瓜攀爬，夏天的脚步悄然而至，万物进入旺盛生长期。"
+  },
+  {
+    term_id: 8,
+    title: "小满",
+    content: "苦菜茂盛，喜阴的草类枯萎，麦子渐渐饱满，小得盈满，是收获的前奏。"
+  },
+  {
+    term_id: 9,
+    title: "芒种",
+    content: "螳螂破壳而出，伯劳鸟开始鸣叫，反舌鸟沉默，麦收时节，农事繁忙。"
+  },
+  {
+    term_id: 10,
+    title: "夏至",
+    content: "鹿角脱落，蝉鸣阵阵，半夏生长，白昼最长的一天，阳气达到顶峰。"
+  },
+  {
+    term_id: 11,
+    title: "小暑",
+    content: "温风习习，蟋蟀躲在墙角，鹰开始学习飞翔，盛夏的热浪滚滚而来。"
+  },
+  {
+    term_id: 12,
+    title: "大暑",
+    content: "腐草化为萤火虫，土壤湿润闷热，大雨时常倾盆，一年中最热的时候。"
+  },
+  {
+    term_id: 13,
+    title: "立秋",
+    content: "凉风习习，白露凝结，寒蝉鸣叫，秋天的脚步悄然而至，暑热渐消。"
+  },
+  {
+    term_id: 14,
+    title: "处暑",
+    content: "鹰开始捕猎，天地肃杀，庄稼成熟，暑气渐止，秋意渐浓。"
+  },
+  {
+    term_id: 15,
+    title: "白露",
+    content: "大雁南飞，燕子归去，群鸟储存食物，清晨的露水凝结成珠，秋意渐深。"
+  },
+  {
+    term_id: 16,
+    title: "秋分",
+    content: "雷声渐止，昆虫封塞洞穴，河流水位下降，昼夜再次平分，秋高气爽。"
+  },
+  {
+    term_id: 17,
+    title: "寒露",
+    content: "大雁全部南飞，雀鸟消失蛤蜊出现，菊花盛开，露水寒凉，深秋已至。"
+  },
+  {
+    term_id: 18,
+    title: "霜降",
+    content: "豺狼捕猎，树叶飘落，昆虫冬眠，霜花初现，秋天即将结束。"
+  },
+  {
+    term_id: 19,
+    title: "立冬",
+    content: "水开始结冰，土地冻结，野鸡消失大蛤出现，冬天的序幕正式拉开。"
+  },
+  {
+    term_id: 20,
+    title: "小雪",
+    content: "彩虹消失，天地闭塞，雪花飘落，冬天真正来临。"
+  },
+  {
+    term_id: 21,
+    title: "大雪",
+    content: "寒号鸟停止鸣叫，老虎开始交配，荔草生长，大雪纷飞，银装素裹。"
+  },
+  {
+    term_id: 22,
+    title: "冬至",
+    content: "蚯蚓蜷缩，麋鹿角脱落，泉水涌动，白昼最短，阴极阳生。"
+  },
+  {
+    term_id: 23,
+    title: "小寒",
+    content: "大雁北归，喜鹊筑巢，野鸡鸣叫，寒冬已深，春天不远了。"
+  },
+  {
+    term_id: 24,
+    title: "大寒",
+    content: "母鸡孵化小鸡，猛禽飞翔迅速，水域冰层最厚，一年中最冷的时候，也是迎接新春的准备。"
   }
 ];

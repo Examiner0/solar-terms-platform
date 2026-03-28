@@ -53,13 +53,16 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 import { statsAPI } from '../utils/api.js'
 
 // 浏览统计数据
 const todayVisits = ref(0)
 const monthVisits = ref(0)
 const totalVisits = ref(0)
+
+// 定时器ID
+let statsInterval = null
 
 // 获取统计数据
 const fetchStats = async () => {
@@ -102,7 +105,15 @@ const handleFooterLink = (type) => {
 onMounted(() => {
   fetchStats()
   // 每30秒刷新一次统计数据
-  setInterval(fetchStats, 30000)
+  statsInterval = setInterval(fetchStats, 30000)
+})
+
+// 组件卸载时清除定时器
+onUnmounted(() => {
+  if (statsInterval) {
+    clearInterval(statsInterval)
+    statsInterval = null
+  }
 })
 
 // 暴露方法

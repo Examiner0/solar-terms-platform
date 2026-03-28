@@ -1,10 +1,11 @@
 {
-  "totalVisits": 1,
+  "totalVisits": 27,
   "dailyVisits": {
-    "2026-03-27": 1
+    "2026-03-27": 14,
+    "2026-03-28": 13
   },
   "monthlyVisits": {
-    "2026-03": 1
+    "2026-03": 27
   },
-  "lastVisitDate": "2026-03-27T00:50:29.333Z"
+  "lastVisitDate": "2026-03-28T03:14:38.365Z"
 }
